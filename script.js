@@ -1,17 +1,18 @@
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
-menuToggle.addEventListener("click", function () {
+menuToggle.addEventListener("click", () => {
     navLinks.classList.toggle("active");
 });
 
+const navItems = document.querySelectorAll(".nav-links a");
 
-const links = document.querySelectorAll(".nav-links a");
+navItems.forEach((item) => {
 
-links.forEach(function (link) {
+    item.addEventListener("click", () => {
 
-    link.addEventListener("click", function () {
         navLinks.classList.remove("active");
+
     });
 
 });
